@@ -25,4 +25,15 @@ h1 {
     border-radius: 8px;
     box-shadow: 0 2px 5px rgba(0,0,0,0.1);
 }
+h2 {
+    border-bottom: 2px solid #1a73e8;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+    color: #1a73e8;
+}
+
+ul {
+    list-style-type: disc;
+    padding-left: 20px;
+}
 
